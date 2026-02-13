@@ -1,0 +1,405 @@
+{
+  "total_attempts": 88,
+  "successful": 83,
+  "failed": 5,
+  "models": {
+    "F1": {
+      "successful": 11,
+      "failed": 0,
+      "codes": {
+        "KOSMA": {
+          "n_points": 205,
+          "n_species": 8
+        },
+        "CLOUDY": {
+          "n_points": 421,
+          "n_species": 7
+        },
+        "Meudon": {
+          "n_points": 141,
+          "n_species": 8
+        },
+        "UCL_PDR": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Leiden": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "HTBKW": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Sternberg": {
+          "n_points": 58,
+          "n_species": 8
+        },
+        "Bensch": {
+          "n_points": 299,
+          "n_species": 8
+        },
+        "Meijerink": {
+          "n_points": 1001,
+          "n_species": 7
+        },
+        "COSTAR": {
+          "n_points": 201,
+          "n_species": 8
+        },
+        "Morata": {
+          "n_points": 46,
+          "n_species": 8
+        }
+      }
+    },
+    "F2": {
+      "successful": 11,
+      "failed": 0,
+      "codes": {
+        "KOSMA": {
+          "n_points": 203,
+          "n_species": 8
+        },
+        "CLOUDY": {
+          "n_points": 421,
+          "n_species": 7
+        },
+        "Meudon": {
+          "n_points": 211,
+          "n_species": 8
+        },
+        "UCL_PDR": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Leiden": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "HTBKW": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Sternberg": {
+          "n_points": 49,
+          "n_species": 8
+        },
+        "Bensch": {
+          "n_points": 297,
+          "n_species": 8
+        },
+        "Meijerink": {
+          "n_points": 1001,
+          "n_species": 7
+        },
+        "COSTAR": {
+          "n_points": 201,
+          "n_species": 8
+        },
+        "Morata": {
+          "n_points": 46,
+          "n_species": 8
+        }
+      }
+    },
+    "F3": {
+      "successful": 11,
+      "failed": 0,
+      "codes": {
+        "KOSMA": {
+          "n_points": 192,
+          "n_species": 8
+        },
+        "CLOUDY": {
+          "n_points": 484,
+          "n_species": 7
+        },
+        "Meudon": {
+          "n_points": 138,
+          "n_species": 8
+        },
+        "UCL_PDR": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Leiden": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "HTBKW": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Sternberg": {
+          "n_points": 57,
+          "n_species": 8
+        },
+        "Bensch": {
+          "n_points": 288,
+          "n_species": 8
+        },
+        "Meijerink": {
+          "n_points": 1501,
+          "n_species": 6
+        },
+        "COSTAR": {
+          "n_points": 201,
+          "n_species": 8
+        },
+        "Morata": {
+          "n_points": 46,
+          "n_species": 8
+        }
+      }
+    },
+    "F4": {
+      "successful": 11,
+      "failed": 0,
+      "codes": {
+        "KOSMA": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "CLOUDY": {
+          "n_points": 510,
+          "n_species": 7
+        },
+        "Meudon": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "UCL_PDR": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Leiden": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "HTBKW": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Sternberg": {
+          "n_points": 55,
+          "n_species": 8
+        },
+        "Bensch": {
+          "n_points": 295,
+          "n_species": 8
+        },
+        "Meijerink": {
+          "n_points": 1001,
+          "n_species": 7
+        },
+        "COSTAR": {
+          "n_points": 201,
+          "n_species": 8
+        },
+        "Morata": {
+          "n_points": 46,
+          "n_species": 8
+        }
+      }
+    },
+    "V1": {
+      "successful": 10,
+      "failed": 1,
+      "codes": {
+        "KOSMA": {
+          "n_points": 213,
+          "n_species": 8
+        },
+        "CLOUDY": {
+          "n_points": 423,
+          "n_species": 7
+        },
+        "Meudon": {
+          "n_points": 142,
+          "n_species": 8
+        },
+        "UCL_PDR": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Leiden": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "HTBKW": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Sternberg": {
+          "n_points": 57,
+          "n_species": 8
+        },
+        "Bensch": {
+          "n_points": 309,
+          "n_species": 8
+        },
+        "Meijerink": {
+          "n_points": 1001,
+          "n_species": 7
+        },
+        "COSTAR": {
+          "n_points": 201,
+          "n_species": 8
+        },
+        "Morata": {
+          "status": "not found"
+        }
+      }
+    },
+    "V2": {
+      "successful": 10,
+      "failed": 1,
+      "codes": {
+        "KOSMA": {
+          "n_points": 209,
+          "n_species": 8
+        },
+        "CLOUDY": {
+          "n_points": 449,
+          "n_species": 7
+        },
+        "Meudon": {
+          "n_points": 211,
+          "n_species": 8
+        },
+        "UCL_PDR": {
+          "n_points": 91,
+          "n_species": 8
+        },
+        "Leiden": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "HTBKW": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Sternberg": {
+          "n_points": 50,
+          "n_species": 8
+        },
+        "Bensch": {
+          "n_points": 297,
+          "n_species": 8
+        },
+        "Meijerink": {
+          "n_points": 1001,
+          "n_species": 7
+        },
+        "COSTAR": {
+          "n_points": 201,
+          "n_species": 8
+        },
+        "Morata": {
+          "status": "not found"
+        }
+      }
+    },
+    "V3": {
+      "successful": 10,
+      "failed": 1,
+      "codes": {
+        "KOSMA": {
+          "n_points": 191,
+          "n_species": 8
+        },
+        "CLOUDY": {
+          "n_points": 491,
+          "n_species": 7
+        },
+        "Meudon": {
+          "n_points": 141,
+          "n_species": 8
+        },
+        "UCL_PDR": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Leiden": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "HTBKW": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Sternberg": {
+          "n_points": 57,
+          "n_species": 8
+        },
+        "Bensch": {
+          "n_points": 288,
+          "n_species": 8
+        },
+        "Meijerink": {
+          "n_points": 1501,
+          "n_species": 6
+        },
+        "COSTAR": {
+          "n_points": 201,
+          "n_species": 8
+        },
+        "Morata": {
+          "status": "not found"
+        }
+      }
+    },
+    "V4": {
+      "successful": 9,
+      "failed": 2,
+      "codes": {
+        "KOSMA": {
+          "n_points": 217,
+          "n_species": 8
+        },
+        "CLOUDY": {
+          "n_points": 610,
+          "n_species": 7
+        },
+        "Meudon": {
+          "n_points": 216,
+          "n_species": 8
+        },
+        "UCL_PDR": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Leiden": {
+          "n_points": 199,
+          "n_species": 8
+        },
+        "HTBKW": {
+          "n_points": 200,
+          "n_species": 8
+        },
+        "Sternberg": {
+          "n_points": 55,
+          "n_species": 8
+        },
+        "Bensch": {
+          "status": "not found"
+        },
+        "Meijerink": {
+          "n_points": 1001,
+          "n_species": 8
+        },
+        "COSTAR": {
+          "n_points": 201,
+          "n_species": 8
+        },
+        "Morata": {
+          "status": "not found"
+        }
+      }
+    }
+  },
+  "start_time": 1770387736.2608602,
+  "end_time": 1770387741.854486,
+  "elapsed_seconds": 5.593625783920288
+}
