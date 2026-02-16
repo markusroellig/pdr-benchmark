@@ -1,0 +1,9 @@
+#			MODEL 2
+#  PDR Model for Leiden Workshop - Surface brightness of FS lines
+# (calculated for a pencil beam towards the center of the clump)
+#				May 19, 2004 Frank Bensch
+[CII]	158 micron	1.78E-04
+[OI]	 63 micron	1.71E-05
+[OI]	146 micron	1.07E-06
+[CI]	610 micron	4.01E-06
+[CI]	370 micron	9.20E-06

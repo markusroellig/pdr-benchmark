@@ -1,0 +1,460 @@
+
+\documentclass{article}
+\usepackage{pslatex}
+
+
+
+\begin{document}
+\begin{center}
+{\LARGE PDR-Model Characteristics\protect\footnote{written by M.R\"ollig, updated 6.Nov.2003}}
+\end{center}
+\tableofcontents
+\clearpage
+\noindent
+Mark all matching characteristics of Your PDR-Model with a X in the corresponding brackets ( like ( X ) ). Please try to give full references as far as possible. Additional remarks, which do not fit to any of the given questions can be added at the end of the questionnaire. Please contact M.R\"ollig (roellig@ph1.uni-koeln.de) for comments or additions.
+\section{Model Identification}
+\begin{description}
+\item[Name of the Model]\dotfill
+\item[List of Authors]\dotfill
+\item[Institute]\dotfill
+\item[Contact Email]\dotfill
+\item[Model has been presented/discussed in (Ref.):]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[Additional Info]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\end{description}
+\section{Geometry}
+\begin{description}
+\item[(  )] spherical 
+\item[(  )] plane-parallel (semi-infinite) 
+\item[(  )] plane-parallel (finite)
+\item[(  )] ensemble of clouds (Ref.:\dotfill) 
+\item[(  )] other (Ref.:\dotfill) 
+\item[Density]\quad
+\begin{description}
+\item[(  )] homogeneous
+\item[(  )] density gradient (Eq.:\dotfill)
+\item[(  )] velocity field (Eq.:\dotfill)
+\item[(  )] time dependant geometry (\dotfill)
+\end{description}
+\end{description}
+\section{Radiation Field}
+\begin{description}
+\item[(  )] isotropic\footnote{The important difference between isotropic vs. unidirectional or collimated radiation is the resulting local mean intensity. If one just accounts for a uni-directional radiation field the mean intensity just drops exponentially with $\tau$. In an isotropic radiation field one has to integrate over all angles to obtain $\bar{I}_\nu$.} (Ref.:\dotfill)
+\item[(  )] uni-directional (Ref.:\dotfill)
+\item[(  )] other (Ref.:\dotfill)
+\end{description}
+\subsection{Radiation sources}
+\begin{description}
+\item[(  )] external source
+\begin{description}
+\item[(  )] Habing field
+\item[(  )] Draine field
+\item[(  )] Other (Ref.:\dotfill)
+\item[(  )] detailed spectral energy distribution (Ref.:\dotfill)
+\end{description}
+\item[(  )] internal source
+\begin{description}
+\item[(  )] Habing field
+\item[(  )] Draine field
+\item[(  )] Other (Ref.:\dotfill)
+\item[(  )] detailed spectral energy distribution (Ref.:\dotfill)
+\end{description}
+\end{description}
+\section{Chemistry}
+\begin{description}
+\item[(  )] time dependant solution(Ref.:\dotfill)
+\item[(  )] stationary solution(Ref.:\dotfill)
+\item[Underlying Database]\quad
+\begin{description}
+\item[(  )] UMIST95
+\item[(  )] UMIST99
+\item[(  )] NSM
+\item[(  )] other (Ref.:\dotfill)
+\end{description}
+\item[extension of database:]\quad
+\begin{description}
+\item[]Ref.:\dotfill
+\item[]Ref.:\dotfill
+\item[]Ref.:\dotfill
+\end{description}
+\item[(  )] fixed number of included species  (number: .........)
+\item[(  )] variable number of included species  (.........-.........)
+\item[(  )] PAH's included  (Ref.:\dotfill)
+\item[(  )] depletion on grains/ice included (Ref.:\dotfill)
+\item[(  )] formation of H$_2$ on grains (Ref./Eq.:\dotfill)
+\item[(  )] formation of other molecules on grains (Ref./Eq.:\dotfill)
+\item[(  )] desorption mechanisms included
+\begin{description}
+\item[(  )] photoevaporation
+\item[(  )] CR spot heating
+\item[(  )] grain-grain collisions
+\item[(  )] grain sputtering
+\end{description}
+\item[(  )] metallicity effects included
+\begin{description}
+\item[(  )] scaling law\footnote{functional interrelation e.g. X(C)=Z$^\alpha \times$X(C)} for elemental abundances (Eq./Ref.:\dotfill)
+\item[(  )] scaling law\footnotemark[3] for dust abundance (Eq./Ref.:\dotfill)
+\item[(  )] scaling law\footnotemark[3] for PAH abundance (Eq./Ref.:\dotfill)
+\item[(  )] metallicity  dependant heating rates (Ref.:\dotfill)
+\item[(  )] metallicity  dependant cooling rates (Ref.:\dotfill)
+\end{description}
+\item[(  )] isotopomers included
+\begin{description}
+\item[(  )] D
+\item[(  )] $^{13}$C
+\item[(  )] $^{17}$O
+\item[(  )] $^{18}$O
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\item[(  )] other \dotfill
+\item[(  )] other \dotfill
+\end{description}
+\section{Thermal Balance}
+\begin{description}
+\item[(  )] fixed temperature law (Eq.:\dotfill)
+\item[(  )] temperature determined from energy balance
+\item[Cooling Functions]\quad
+\begin{description}
+\item[(  )] gas-grain cooling (Ref.:\dotfill)
+\item[(  )] radiative line cooling (details in section \ref{rad2})
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\item[Heating Functions]\quad
+\begin{description}
+\item[(  )] H$_2^*$ vibrational deexcitation 
+\begin{description}
+\item[(  )] single line approximation(Ref.:\dotfill)
+\item[(  )] only $\nu$-levels but no J(Ref.:\dotfill)
+\item[(  )] full rot-vib treatment (number of $\nu$/J levels:\dotfill 
+\item[] Ref.:\dotfill)
+\end{description} 
+\item[(  )] H$_2$ dissociation (Ref.:\dotfill)
+\item[(  )] H$_2$ formation (Ref.:\dotfill)
+\item[(  )] CR heating (Ref.:\dotfill)
+\item[(  )] PE heating (Ref.:\dotfill)
+\item[(  )] XR heating (Ref.:\dotfill)
+\item[(  )] PAH heating (Ref.:\dotfill)
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\end{description}
+\section{Radiative Transfer}
+\subsection{UV transfer}\label{rad1}
+\begin{description}
+\item[(  )] RT solved for precomputed density and temperature structure
+\item[(  )] RT solved selfconsistently with chemical and thermal balance equations
+\item[Attenuation of the photodissociation rates]\quad
+\begin{description}
+\item[(  )] via simple exponentials (e.g. like in UMIST) (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] via biexponentials (e.g. Sternberg \& Dalgarno 1995) (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] other (Ref.:\dotfill)
+\end{description}
+\item[Dust Properties]\quad
+\begin{description}
+\item[(  )] treatment of radiative transfer (Ref.:\dotfill)
+\item[(  )] grain size distribution (Ref.:\dotfill)
+\item[(  )] extinction/scattering law in UV(normalized to A$_V$(Ref.:\dotfill)
+\item[(  )] albedo (Ref.:\dotfill)
+\item[(  )] scattering function (Eq./Ref.:\dotfill)
+\end{description}
+\item[Shielding of H$_2$]\quad
+\begin{description}
+\item[(  )] No
+\item[(  )] shielding factors (Ref.:\dotfill)
+\item[(  )] single line Ref.:\dotfill)
+\item[(  )] detailed solution (Ref.:\dotfill)
+\end{description}
+\item[Shielding of CO]\quad
+\begin{description}
+\item[(  )] No
+\item[(  )] shielding factors (Ref.:\dotfill)
+\item[(  )] single line Ref.:\dotfill)
+\item[(  )] detailed solution (Ref.:\dotfill)
+\item[(  )] Isotope selective photodissociation(Ref.:\dotfill)
+\end{description}
+\item[UV Profile Function for absorption lines (H$_2$/CO/...)]\quad
+\begin{description}
+\item[(  )] Gaussian (doppler parameter:\dotfill)
+\item[(  )] Voigt
+\item[(  )] Box (width:\dotfill)
+\item[(  )] other (Ref.:\dotfill)
+\end{description}
+\end{description}
+\subsection{Radiative Transfer in Cooling Lines}\label{rad2}
+\begin{description}
+\item[Method:]\quad
+\begin{description}
+\item[(  )] Escape probability (Ref.:\dotfill
+\item[] $\beta(\vec{r})=$\dotfill)
+\item[(  )] other \dotfill
+\end{description}
+\item[(  )] Solution of RT equation in given geometry
+\item[(  )] IR pumping (e.g. OI) (Ref.:\dotfill)
+\item[Remarks]\dotfill )
+\item[Cooling Lines included:]\quad
+\begin{description}
+\item[(  )] O (63$\mu$,146$\mu$,\dotfill) 
+\item[(  )] $^{12}$CO rotational lines (up to J:........)
+\item[(  )] $^{12}$C$^+$ (158 $\mu$)
+\item[(  )] $^{12}$C (610 $\mu$,370 $\mu$,\dotfill)
+\item[(  )] Si$^+$ (35 $\mu$)
+\item[(  )] $^{13}$CO rotational lines (up to J:........)
+\item[(  )] OH rotational lines (up to J:........)
+\item[(  )] H$_2$O rotational lines (up to J:........)
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\end{description}
+\subsection{Radiative Transfer of Observable Line Intensities}\label{rad3}
+\begin{description}
+\item[Method:]\quad
+\begin{description}
+\item[(  )] Escape probability (Ref.:\dotfill
+\item[] $\beta(\vec{r})=$\dotfill)
+\item[(  )] other \dotfill
+\item[(  )] no separate treatment from cooling lines (fully self-consistent) 
+\end{description}
+\item[(  )] Solution of RT equation in given geometry
+\item[Remarks]\dotfill) 
+\item[Lines included:]\quad
+\begin{description}
+\item[(  )] O (no. of lines:...........)
+\item[(  )] C (no. of lines:...........)
+\item[(  )] C$^+$ (no. of lines:...........)
+\item[(  )] CO (no. of lines:...........)
+\item[(  )] $^{13}$CO (no. of lines:...........)
+\item[(  )] C$^{18}$O (no. of lines:...........)
+\item[(  )] $^{13}$C$^{18}$O (no. of lines:...........)
+\item[(  )] H$_{2}$O (no. of lines:...........)
+\item[(  )] H$_{2}$$^{18}$O (no. of lines:...........)
+\item[(  )] other .............(no. of lines:...........)(Ref.:\dotfill)
+\item[(  )] other .............(no. of lines:...........)(Ref.:\dotfill)
+\item[(  )] other .............(no. of lines:...........)(Ref.:\dotfill)
+\end{description}
+\item[Computed Line Properties:]\quad
+\item[(  )] fully resolved line profiles (remark:\dotfill
+\item[]\dotfill)
+\item[(  )] contiunuum radiation/radiative transfer of HII-regions\dotfill
+\item[]\dotfill
+\item[(  )] intensities at line center (remark:\dotfill
+\item[]\dotfill)
+\item[(  )] line integrated intensities (remark:\dotfill
+\item[]\dotfill)
+\item[(  )] corresponding optical depths (remark:\dotfill
+\item[]\dotfill)
+\item[Local velocity dispersion/line profile]\quad
+\begin{description}
+\item[(  )] Gaussian (doppler parameter:\dotfill)
+\item[(  )] Box (width:\dotfill)
+\item[(  )] other (Ref.:\dotfill)
+\end{description}
+\item[(  )] antenna characteristics included
+\begin{description}
+\item[(  )] HPBW ${ > \atop < }$ cloud (\dotfill)
+\item[(  )] beam efficiency(\dotfill)
+\item[(  )] atmospheric properties (\dotfill)
+\item[(  )] particular telescope simulated (\dotfill)
+\item[(  )] beam function (\dotfill)
+\item[(  )] \dotfill
+\end{description}
+\item[(  )] turbulence included (Ref.: \dotfill)
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\section{Rate Coefficients}
+\begin{description}
+\item[Collision Rates]\quad
+\begin{description}
+\item[(  )] H-H (Ref.:\dotfill)
+\item[(  )] H-H$_2$(Ref.:\dotfill)
+\item[(  )] H$_2$-H$^+$ (Ref.:\dotfill)
+\item[(  )] H$_2$-$e$ (Ref.:\dotfill)
+\item[(  )] H$_2$-H$_2$ (Ref.:\dotfill)
+\item[(  )] CO-H (Ref.:\dotfill)
+\item[(  )] CO-H$_2$ (Ref.:\dotfill)
+\item[(  )] CO-$e$ (Ref.:\dotfill)
+\item[(  )] C$^+$-$e$ (Ref.:\dotfill)
+\item[(  )] C$^+$-H$_2$ (Ref.:\dotfill)
+\item[(  )] C$^+$-H (Ref.:\dotfill)
+\item[(  )] OI-$e$ (Ref.:\dotfill)
+\item[(  )] OI-H$_2$ (Ref.:\dotfill)
+\item[(  )] OI-H (Ref.:\dotfill)
+\item[(  )] ...-H (Ref.:\dotfill)
+\item[(  )] ...-H (Ref.:\dotfill)
+\item[(  )] ...-H (Ref.:\dotfill)
+\item[(  )] ...-H$_2$ (Ref.:\dotfill)
+\item[(  )] ...-H$_2$ (Ref.:\dotfill)
+\item[(  )] ...-H$_2$ (Ref.:\dotfill)
+\item[(  )] ...-H$_2$O (Ref.:\dotfill)
+\item[(  )] ...-H$_2$O (Ref.:\dotfill)
+\item[(  )] ...-H$_2$O (Ref.:\dotfill)
+\item[(  )] ...-H$_2$O (Ref.:\dotfill)
+\item[(  )] dust-H/H$_2$ (Ref.:\dotfill)
+\item[(  )] dust-... (Ref.:\dotfill)
+\item[(  )] dust-... (Ref.:\dotfill)
+\item[(  )] dust-... (Ref.:\dotfill)
+\item[(  )] PAH-... (Ref.:\dotfill)
+\item[(  )] PAH-... (Ref.:\dotfill)
+\item[(  )] PAH-... (Ref.:\dotfill)
+\item[(  )] PAH-... (Ref.:\dotfill)
+\item[(  )] ...... (Ref.:\dotfill)
+\item[(  )] ...... (Ref.:\dotfill)
+\item[(  )] ...... (Ref.:\dotfill)
+\item[(  )] ...... (Ref.:\dotfill)
+\end{description}
+\item[A-values]\quad
+\begin{description}
+\item[(  )] CO (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] H$_2$ (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] C (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] O (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] OH (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] C$^+$ (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] H$_2$O (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] ......(Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] ...... (Ref.:\dotfill
+\item[]\dotfill)
+\item[(  )] ...... (Ref.:\dotfill
+\item[]\dotfill)
+\end{description}
+\end{description}
+\section{Output}
+\begin{description}
+\item[(  )] abundance profiles over (A$_V$/depth)
+\item[(  )] temperature profile over (A$_V$/depth)
+\item[(  )] emitted intensities (details at \ref{rad3})
+\item[(  )] opacities at linecenters (\dotfill)
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\section{Numerics}
+\begin{description}
+\item[Gridded variables]\quad
+\begin{description}
+\item[(  )] frequency/wavelength
+\item[(  )] temperature
+\item[(  )] spatial coordinate(s)
+\item[(  )] velocity
+\item[(  )] time
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\item[Gridding strategies:]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[Numerical method to solve the chemical network:]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[](Ref.:\dotfill)
+\item[Numerical method to solve the thermal balance:]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[](Ref.:\dotfill)
+\item[Numerical method to solve the radiative transfer:]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[](Ref.:\dotfill)
+\item[Description of the iteration schemes]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[Numerical parameters to tune convergence/computation speed/accuracy]\quad
+\begin{description}
+\item[(  )] step size (\dotfill)
+\item[(  )] accuracy goal (\dotfill)
+\item[(  )] starting solution (\dotfill)
+\item[(  )] methods for convergence acceleration (\dotfill)
+\item[(  )] parallelized code(\dotfill)
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\item[Usage of numerical standard routines/packages]\quad
+\begin{description}
+\item[(  )] NAG
+\item[(  )] BLAS
+\item[(  )] SLATEC
+\item[(  )] ODEPACK (LSODE)
+\item[(  )] LINPACK
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\end{description}
+\section{Misc}
+\begin{description}
+\item[Hardware]\quad
+\begin{description}
+\item[(  )] x86 PC \dotfill
+\item[(  )] SUN \dotfill
+\item[(  )] HP \dotfill
+\item[(  )] DEC \dotfill
+\item[(  )] IBM \dotfill
+\item[(  )] \dotfill
+\end{description}
+\item[Operating System]\quad
+\begin{description}
+\item[(  )] Linux \dotfill
+\item[(  )] Solaris \dotfill
+\item[(  )] HP-UX \dotfill
+\item[(  )] MacOS \dotfill
+\item[(  )] other UNIX \dotfill
+\item[(  )] MS Windows \dotfill
+\item[(  )] \dotfill
+\end{description}
+\item[Compiler]\quad
+\begin{description}
+\item[Fortran]\quad 
+\begin{description}
+\item[(  )] g77
+\item[(  )] g90
+\item[(  )] Absoft f77
+\item[(  )] Absoft f90
+\item[(  )] Sun Workshop f77
+\item[(  )] Sun Workshop f90
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\item[C/C++]\quad 
+\begin{description}
+\item[(  )] gcc
+\item[(  )] Sun Workshop C/C++ compiler
+\item[(  )] \dotfill
+\item[(  )] \dotfill
+\end{description}
+\item[(  )] other (\dotfill)
+\end{description}
+\item[Memory Requirements (MB):]\dotfill
+\item[Processor Speed (MHz):]\dotfill
+\item[Standard computation time for one model:]\dotfill
+\end{description}
+\section{Remarks}
+\begin{description}
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\item[]\dotfill
+\end{description}
+\end{document}
+
+%%% End:

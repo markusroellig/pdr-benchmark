@@ -205,48 +205,54 @@ class PDRModelOutput:
         )
 
         # Interpolate densities (log-log)
+        # Use NaN outside data range (no extrapolation)
         for species, density in self.densities.items():
             if len(density) == self.n_points and np.all(density > 0):
                 log_interp = interp1d(
                     self.av, np.log10(density),
-                    bounds_error=False, fill_value='extrapolate'
+                    bounds_error=False, fill_value=np.nan
                 )
                 new_output.densities[species] = 10**log_interp(av_grid)
 
         # Interpolate columns (log-log)
+        # Use NaN outside data range (no extrapolation)
         for species, column in self.columns.items():
             if len(column) == self.n_points and np.all(column > 0):
                 log_interp = interp1d(
                     self.av, np.log10(column),
-                    bounds_error=False, fill_value='extrapolate'
+                    bounds_error=False, fill_value=np.nan
                 )
                 new_output.columns[species] = 10**log_interp(av_grid)
 
         # Interpolate photorates (log-log)
+        # Use NaN outside data range (no extrapolation)
         for rate_name, rate in self.photo_rates.items():
             if len(rate) == self.n_points and np.all(rate > 0):
                 log_interp = interp1d(
                     self.av, np.log10(rate),
-                    bounds_error=False, fill_value='extrapolate'
+                    bounds_error=False, fill_value=np.nan
                 )
                 new_output.photo_rates[rate_name] = 10**log_interp(av_grid)
 
         # Interpolate heating rates (log-log for positive values)
+        # Use NaN outside data range (no extrapolation)
         for process, rate in self.heating_rates.items():
             if len(rate) == self.n_points and np.all(rate > 0):
                 log_interp = interp1d(
                     self.av, np.log10(rate),
-                    bounds_error=False, fill_value='extrapolate'
+                    bounds_error=False, fill_value=np.nan
                 )
                 new_output.heating_rates[process] = 10**log_interp(av_grid)
 
         # Interpolate cooling rates (absolute value for log, restore sign)
+        # Use NaN outside data range (no extrapolation)
         for process, rate in self.cooling_rates.items():
             if len(rate) == self.n_points and np.all(np.abs(rate) > 0):
                 sign = np.sign(rate)
+                abs_rate = np.abs(rate)
                 log_interp = interp1d(
-                    self.av, np.log10(np.abs(rate)),
-                    bounds_error=False, fill_value='extrapolate'
+                    self.av, np.log10(abs_rate),
+                    bounds_error=False, fill_value=np.nan
                 )
                 new_output.cooling_rates[process] = sign[0] * 10**log_interp(av_grid)
 

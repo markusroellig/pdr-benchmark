@@ -1,0 +1,42 @@
+
+Leiden workshop models F1 through F8 recomputed on 1 Dec 04.
+These models use the "LeBourlot" cooling data. 
+These computations were done assuming *simple exponential* fits
+for the attenuation factors of the photodissociation rates.
+
+
+F1  n=1.000e3 chi=10  Tgas=50 Tdust=20
+F2  n=1.000e3 chi=1e5 Tgas=50 Tdust=20
+F3  n=3.162e5 chi=10  Tgas=50 Tdust=20
+F4  n=3.162e5 chi=1e5 Tgas=50 Tdust=20
+
+F5  n=1.000e3 chi=10  gas and dust temps computed
+F6  n=1.000e3 chi=1e5 gas and dust temps computed
+F7  n=3.162e5 chi=10  gas and dust temps computed 
+F8  n=3.162e5 chi=1e5 gas and dust temps computed
+
+
+Each subdirectory contains seven files with the
+following data
+
+fort.42  
+z         Av        nH        nH2       nC+       nC        nCO       nO        nO2       nCH       nOH       ne        nHe+      nH+       nH3+
+
+
+fort.43
+z         Av        NH        NH2       NC+       NC        NCO       NO        NO2       NCH       NOH       Ne        NHe+      NH+       NH3+
+
+
+fort.45
+z          Av         H2dis      COdis      Cion
+
+z         Av        Tgas      Tdust
+fort.46
+z          Av         jCII158    jOI63      jOI146     jCI610     jCI370     PE         totH       totC       H2vib      GG
+
+fort.47
+z          Av         I_CII158   I_OI63     I_OI146    I_CI610    I_CI370
+
+
+fort.48
+z         Av        Tgas      Tdust

@@ -1,0 +1,18 @@
+Von: Oscar Morata [omorata@pacific.mps.ohio-state.edu]
+Gesendet: Mittwoch, 7. April 2004 17:50
+An: Markus Roellig
+Betreff: Lee96mod F2 FGk
+
+
+Hello again
+
+I send you the results for the Lee96mod, F2, with a big difference. As I could not use the high UV radiation field with the model I was using(as was evident in the comparison), I have used the FGK approximation for these files, just to test it is better (which I think it is).
+		oscar
+
+Oscar Morata
+The Ohio State University
+Department of Physics
+174 W. 18th Ave.
+Columbus, OH 43210-1106 USA
+tel: 614-292-4492
+fax: 614-292-7557

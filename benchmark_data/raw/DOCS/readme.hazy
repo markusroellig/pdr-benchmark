@@ -1,0 +1,26 @@
+Hazy - a Brief Introduction to Cloudy
+
+Hazy is the complete documentation for Cloudy.
+It is available in two formats, Adobe Acrobat and
+the Adobe-Microsoft versions of postscript.
+
+Hazy comes in four parts:
+Vol I, Introduction and Commands
+Vol II,  Computational Methods
+Vol III, Other Details, test cases
+Vol IV, Output and emission lines
+
+Acrobat
+This is the preferred method of obtaining Hazy.
+An Acrobat Reader may be obtained (free of charge) from Adobe at
+http://www.adobe.com/
+
+Postscript
+The postscript version requires a modern printer with at
+least a megabyte of memory and the standard postscript fonts built in.
+The postscript files may not be
+readable with the standard free Unix postscript viewers.  They
+ARE valid postcript files, however (they were used to generate
+the acrobat files!).
+
+
